@@ -1,0 +1,6 @@
+{
+  "name": "Play the Data - AI Game Zone",
+  "description": "Real-time biometric and survival ranking dashboard for the MOVE THE LIMIT e-sports event.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
